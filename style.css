@@ -277,16 +277,11 @@ header {
 }
 
 /* --- Photo for each service card --- */
+
+/* Lifestyle photos: fill the card (cropped to fit) */
 .card-photo--wiring {
-  background-image: url("https://images.unsplash.com/photo-1705579610383-4f9b36e2a920?auto=format&fit=crop&w=800&q=70");
-}
-
-.card-photo--lights {
-  background-image: url("https://images.unsplash.com/photo-1716913015560-a231400ce141?auto=format&fit=crop&w=800&q=70");
-}
-
-.card-photo--socket {
-  background-image: url("https://images.unsplash.com/photo-1631329456948-f422b8e7686d?auto=format&fit=crop&w=800&q=70");
+  /* w=828 instead of w=3840: same look, much faster to load */
+  background-image: url("https://business.moglix.com/_next/image?url=https%3A%2F%2Fblog.business.moglix.com%2Fwp-content%2Fuploads%2F2026%2F07%2FTypes-Of-Electrical-Wiring-for-House-Installation.jpg&w=828&q=75");
 }
 
 .card-photo--panel {
@@ -295,10 +290,6 @@ header {
 
 .card-photo--inverter {
   background-image: url("https://images.unsplash.com/photo-1744113439895-14529bb2f6e6?auto=format&fit=crop&w=800&q=70");
-}
-
-.card-photo--emergency {
-  background-image: url("https://images.unsplash.com/photo-1612203264166-e00118d63b94?auto=format&fit=crop&w=800&q=70");
 }
 
 .card-photo--plumbing {
@@ -313,33 +304,45 @@ header {
   background-image: url("https://images.unsplash.com/photo-1624701928517-44c8ac49d93c?auto=format&fit=crop&w=800&q=70");
 }
 
-/* Geyser: product photo on white, shown fully (not cropped) */
+/* Product photos on white: show the whole product, never cropped */
+.card-photo--lights {
+  background-image: url("https://electricbasket.in/wp-content/uploads/2025/12/quickair2.webp");
+}
+
+.card-photo--socket {
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZJykFTSMv6ZnN-07BuBW-BGEpDS4pjlYX47SBonqRig&s=10");
+}
+
+.card-photo--emergency {
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiSHCm8GBEhaKWyZg0apt9fuUkGEu1PvYV18VBbFyVHg&s=10");
+}
+
+.card-photo--cooler {
+  background-image: url("https://www.epaal.in/cdn/shop/files/2_71cb9243-9524-4992-995a-219db4fd5118.jpg?v=1776918678&width=360");
+}
+
 .card-photo--geyser {
   background-image: url("https://longwayindia.com/cdn/shop/files/LW-Superb-Gray-10L-P1_327605e3-feac-4084-b0aa-ffa465f2cdbb.jpg?v=1760073165&width=700");
+}
+
+/* Shared "fit" style for all product photos above */
+.card-photo--lights,
+.card-photo--socket,
+.card-photo--emergency,
+.card-photo--cooler,
+.card-photo--geyser {
+  padding: 12px;                 /* breathing room around the product */
   background-color: var(--white);
+  background-origin: content-box;
   background-size: contain;
 }
 
+.card-photo--lights::after,
+.card-photo--socket::after,
+.card-photo--emergency::after,
+.card-photo--cooler::after,
 .card-photo--geyser::after {
-  display: none;
-}
-
-/* Cooler: no photo, big icon on a gradient */
-.card-photo--icon {
-  background-image: linear-gradient(135deg, #1e3a8a, #0ea5e9);
-}
-
-.card-photo--icon::after {
-  display: none;
-}
-
-.card-photo--icon .icon {
-  inset: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 4rem;
-  transform-origin: center;
+  display: none;                 /* no dark fade on white photos */
 }
 
 /* --- Card hover / press --- */
