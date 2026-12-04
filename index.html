@@ -3,58 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1f3a">
   <title>Riyaz Electricals | Electrical, Plumbing &amp; Appliance Repair</title>
   <meta name="description" content="Trusted home services: electrical wiring, plumbing, geyser, fan and cooler repairs.">
-   <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Italiana&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-
-  <style>
- 
-
-    .services { background-color: #f5f7fa; }
-
-    .card {
-      overflow: hidden;
-      padding: 0;
-      background: #fff;
-      border-radius: 14px;
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
-      transition: transform .25s ease, box-shadow .25s ease;
-    }
-    .card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.14);
-    }
-    .card-photo {
-      position: relative;
-      height: 180px;
-      background-color: #1f2937;
-      background-size: cover;
-      background-position: center;
-    }
-    .card-photo::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(to top, rgba(0,0,0,.35), rgba(0,0,0,0) 60%);
-    }
-    .card-photo .icon {
-      position: absolute;
-      left: 14px;
-      bottom: 10px;
-      z-index: 1;
-      font-size: 1.8rem;
-      margin: 0;
-    }
-    .card-body { padding: 16px 18px 20px; }
-    .card-body h3 { margin: 0 0 6px; }
-    .card-body p  { margin: 0; }
-  </style>
 </head>
 <body>
 
+  <!-- ===== Header ===== -->
   <header>
     <div class="container header-inner">
       <div class="logo">⚡ Riyaz Electricals</div>
@@ -75,153 +35,141 @@
     </div>
   </header>
 
-  <section class="hero">
-    <div class="container">
-      <h1>Reliable Electrical Services for Your Home</h1>
-      <p>Safe wiring, plumbing, geyser, fan and cooler repairs by a trusted local expert.</p>
-      <a href="tel:+919063339113" class="btn btn-yellow">Call Now</a>
-      <a href="https://wa.me/919063339113" class="btn btn-outline">WhatsApp Us</a>
-    </div>
-  </section>
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="container">
+        <h1>Reliable Electrical Services for Your Home</h1>
+        <p>Safe wiring, plumbing, geyser, fan and cooler repairs by a trusted local expert.</p>
+        <a href="tel:+919063339113" class="btn btn-yellow">Call Now</a>
+        <a href="https://wa.me/919063339113" class="btn btn-outline" target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+    </section>
 
-  <section class="services">
-    <div class="container">
-      <h2>Our Services</h2>
-      <p class="subtitle">Everything your home needs, done safely.</p>
+    <!-- ===== Services ===== -->
+    <section class="services" id="services">
+      <div class="container">
+        <h2>Our Services</h2>
+        <p class="subtitle">Everything your home needs, done safely.</p>
 
-      <div class="cards">
+        <div class="cards">
 
-        <!-- ===== Electrical (existing) ===== -->
-        <div class="card">
-          <div class="card-photo" style="background-image:url('https://images.unsplash.com/photo-1705579610383-4f9b36e2a920?auto=format&fit=crop&w=800&q=70')" role="img" aria-label="Electrician doing house wiring">
-            <div class="icon">🏠</div>
+        <article class="card">
+          <div class="card-photo card-photo--wiring" role="img" aria-label="Electrician doing house wiring">
+            <span class="icon" aria-hidden="true">🏠</span>
           </div>
           <div class="card-body">
             <h3>House Wiring</h3>
             <p>New wiring and rewiring for homes, done to safety standards.</p>
           </div>
-        </div>
+        </article>
 
-        <div class="card">
-          <div class="card-photo" style="background-image:url('https://images.unsplash.com/photo-1716913015560-a231400ce141?auto=format&fit=crop&w=800&q=70')" role="img" aria-label="Ceiling fan">
-            <div class="icon">💡</div>
+        <article class="card">
+          <div class="card-photo card-photo--lights" role="img" aria-label="Ceiling fan">
+            <span class="icon" aria-hidden="true">💡</span>
           </div>
           <div class="card-body">
             <h3>Lights &amp; Fans</h3>
             <p>Installation and repair of lights, fans, and switches.</p>
           </div>
-        </div>
+        </article>
 
-        <div class="card">
-          <div class="card-photo" style="background-image:url('https://images.unsplash.com/photo-1631329456948-f422b8e7686d?auto=format&fit=crop&w=800&q=70')" role="img" aria-label="Electric socket on wall">
-            <div class="icon">🔌</div>
+        <article class="card">
+          <div class="card-photo card-photo--socket" role="img" aria-label="Electric socket on wall">
+            <span class="icon" aria-hidden="true">🔌</span>
           </div>
           <div class="card-body">
             <h3>Switch &amp; Socket Repair</h3>
             <p>Fix loose, sparking, or damaged switches and sockets.</p>
           </div>
-        </div>
+        </article>
 
-        <div class="card">
-          <div class="card-photo" style="background-image:url('https://images.pexels.com/photos/257736/pexels-photo-257736.jpeg?auto=compress&w=800')" role="img" aria-label="Electrician working on circuit breaker panel">
-            <div class="icon">🛡️</div>
+        <article class="card">
+          <div class="card-photo card-photo--panel" role="img" aria-label="Electrician working on circuit breaker panel">
+            <span class="icon" aria-hidden="true">🛡️</span>
           </div>
           <div class="card-body">
             <h3>MCB / DB Panel</h3>
             <p>Fuse box upgrades, earthing, and safety checks.</p>
           </div>
-        </div>
+        </article>
 
-        <div class="card">
-          <div class="card-photo" style="background-image:url('https://images.unsplash.com/photo-1744113439895-14529bb2f6e6?auto=format&fit=crop&w=800&q=70')" role="img" aria-label="Control panel with electrical components">
-            <div class="icon">🔋</div>
+        <article class="card">
+          <div class="card-photo card-photo--inverter" role="img" aria-label="Control panel with electrical components">
+            <span class="icon" aria-hidden="true">🔋</span>
           </div>
           <div class="card-body">
             <h3>Inverter &amp; UPS</h3>
             <p>Installation and service for backup power.</p>
           </div>
-        </div>
+        </article>
 
-        <div class="card">
-          <div class="card-photo" style="background-image:url('https://images.unsplash.com/photo-1612203264166-e00118d63b94?auto=format&fit=crop&w=800&q=70')" role="img" aria-label="Electric switch">
-            <div class="icon">🚨</div>
+        <article class="card">
+          <div class="card-photo card-photo--emergency" role="img" aria-label="Electric switch">
+            <span class="icon" aria-hidden="true">🚨</span>
           </div>
           <div class="card-body">
             <h3>Emergency Repair</h3>
             <p>Fast help for power cuts, short circuits, and faults.</p>
           </div>
-        </div>
+        </article>
 
-        <!-- ===== NEW: Geyser, Plumbing, Fans, Coolers ===== -->
-        <div class="card">
-          <div class="card-photo" style="background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPTpuTGTC10lJCeDV_KCuLR5seisZgt5qIYiRBD_TWjA&s=10')" role="img" aria-label="Electric water heater">
-            <div class="icon">♨️</div>
+        <article class="card">
+          <div class="card-photo card-photo--geyser" role="img" aria-label="Electric geyser">
+            <span class="icon" aria-hidden="true">♨️</span>
           </div>
           <div class="card-body">
             <h3>Geyser Repair</h3>
             <p>Heating element, thermostat and leakage repair, plus new geyser installation with safe earthing.</p>
           </div>
+        </article>
+
+        <article class="card">
+          <div class="card-photo card-photo--plumbing" role="img" aria-label="Plumber installing steel pipes">
+            <span class="icon" aria-hidden="true">🚰</span>
+          </div>
+          <div class="card-body">
+            <h3>Plumbing Repair</h3>
+            <p>Leaking pipes, blocked drains, bathroom and kitchen plumbing fixed quickly and neatly.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-photo card-photo--tap" role="img" aria-label="Silver water tap">
+            <span class="icon" aria-hidden="true">🔧</span>
+          </div>
+          <div class="card-body">
+            <h3>Pipe &amp; Tap Fitting</h3>
+            <p>New pipeline fitting, taps, showers, wash basins and water tank connections.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-photo card-photo--fan" role="img" aria-label="Electric fan">
+            <span class="icon" aria-hidden="true">🌀</span>
+          </div>
+          <div class="card-body">
+            <h3>Fan Repair</h3>
+            <p>Ceiling, table and exhaust fan repair, winding, capacitor and regulator replacement.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-photo card-photo--icon" role="img" aria-label="Cooler repair">
+            <span class="icon" aria-hidden="true">❄️</span>
+          </div>
+          <div class="card-body">
+            <h3>Cooler Repair</h3>
+            <p>Air cooler motor, water pump and pad service so your cooler runs strong all summer.</p>
+          </div>
+        </article>
+
         </div>
-
-   <!-- Geyser: no photo, icon only -->
-<div class="card">
-  <div class="card-photo " role="img" style="background-image:url('https://longwayindia.com/cdn/shop/files/2.1_1.jpg?v=1781514537&width=2400')" role="img" aria-label="Electric aria-label="Geyser repair">
-    <div class="icon">♨️</div>
-  </div>
-  <div class="card-body">
-    <h3>Geyser Repair</h3>
-    <p>Heating element, thermostat and leakage repair, plus new geyser installation with safe earthing.</p>
-  </div>
-</div>
-
-<!-- Plumbing: close-up of plumber's hands fitting pipes -->
-<div class="card">
-  <div class="card-photo" style="background-image:url('https://images.pexels.com/photos/6419128/pexels-photo-6419128.jpeg?auto=compress&w=800')" role="img" aria-label="Plumber installing steel pipes">
-    <div class="icon">🚰</div>
-  </div>
-  <div class="card-body">
-    <h3>Plumbing Repair</h3>
-    <p>Leaking pipes, blocked drains, bathroom and kitchen plumbing fixed quickly and neatly.</p>
-  </div>
-</div>
-
-<!-- Pipe & Tap: faucet on sink -->
-<div class="card">
-  <div class="card-photo" style="background-image:url('https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=800&q=70')" role="img" aria-label="Silver water tap">
-    <div class="icon">🔧</div>
-  </div>
-  <div class="card-body">
-    <h3>Pipe &amp; Tap Fitting</h3>
-    <p>New pipeline fitting, taps, showers, wash basins and water tank connections.</p>
-  </div>
-</div>
-
-<!-- Fan: box fan -->
-<div class="card">
-  <div class="card-photo" style="background-image:url('https://images.unsplash.com/photo-1624701928517-44c8ac49d93c?auto=format&fit=crop&w=800&q=70')" role="img" aria-label="Electric fan">
-    <div class="icon">🌀</div>
-  </div>
-  <div class="card-body">
-    <h3>Fan Repair</h3>
-    <p>Ceiling, table and exhaust fan repair, winding, capacitor and regulator replacement.</p>
-  </div>
-</div>
-
-<!-- Cooler: no photo, icon only -->
-<div class="card">
-  <div class="card-photo no-photo" role="img" aria-label="Cooler repair">
-    <div class="icon">❄️</div>
-  </div>
-  <div class="card-body">
-    <h3>Cooler Repair</h3>
-    <p>Air cooler motor, water pump and pad service so your cooler runs strong all summer.</p>
-  </div>
-</div>
-
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
+  <!-- ===== Footer ===== -->
   <footer>
     <p>&copy; 2026 Riyaz Electricals. All rights reserved.</p>
   </footer>

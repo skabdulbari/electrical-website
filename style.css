@@ -1,4 +1,10 @@
-/* ---------- Basic setup ---------- */
+/* =========================================================
+   Riyaz Electricals - main stylesheet
+   Sections: 1 Base | 2 Layout | 3 Header | 4 Buttons | 5 Hero
+             6 Services & cards | 7 Footer | 8 Responsive | 9 Motion
+   ========================================================= */
+
+/* ---------- 1. Base ---------- */
 :root {
   --blue: #0b1f3a;
   --blue-mid: #1d4e89;
@@ -6,6 +12,10 @@
   --white: #ffffff;
   --light: #f5f7fa;
   --text: #1c2733;
+  --muted: #5b6b7c;
+  --whatsapp: #25d366;
+  --whatsapp-dark: #1ebe5b;
+  --gap: 22px;
 }
 
 * {
@@ -20,7 +30,7 @@ body {
   line-height: 1.6;
 }
 
-/* All headings use the same font as the logo */
+/* Headings use the same font as the logo */
 h1,
 h2,
 h3 {
@@ -29,12 +39,13 @@ h3 {
   letter-spacing: 1px;
 }
 
+/* ---------- 2. Layout ---------- */
 .container {
   width: min(1100px, 92%);
   margin: 0 auto;
 }
 
-/* ---------- Header ---------- */
+/* ---------- 3. Header ---------- */
 header {
   background: var(--blue);
   color: var(--white);
@@ -57,7 +68,6 @@ header {
   color: var(--white);
 }
 
-/* ---------- Header contact icons ---------- */
 .contact-icons {
   display: flex;
   align-items: center;
@@ -67,11 +77,11 @@ header {
 .icon-link {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 8px;
   height: 44px;
   min-width: 44px;
   padding: 0 12px;
-  justify-content: center;
   border-radius: 999px;
   background: var(--sky);
   color: var(--blue);
@@ -86,21 +96,11 @@ header {
 }
 
 .icon-link.whatsapp {
-  background: #25d366;
+  background: var(--whatsapp);
   color: var(--white);
 }
 
-.phone-text {
-  display: none;
-}
-
-@media (min-width: 640px) {
-  .phone-text {
-    display: inline;
-  }
-}
-
-/* ---------- Buttons ---------- */
+/* ---------- 4. Buttons ---------- */
 .btn {
   display: inline-block;
   padding: 12px 22px;
@@ -109,7 +109,6 @@ header {
   text-decoration: none;
 }
 
-.btn-white,
 .btn-yellow {
   background: var(--white);
   color: var(--blue);
@@ -120,103 +119,12 @@ header {
   color: var(--white);
 }
 
-/* ---------- Hero ---------- */
-.hero {
-  background:
-    linear-gradient(rgba(109 109 109 / 0%), rgba(11, 31, 58, 0.75)),
-    url("https://selfguard.co.in/admin/app/webroot/uploaded_data/blogs_img/self.png") center / cover no-repeat;
-  color: var(--white);
-  text-align: center;
-  padding: 90px 0 100px;
-  min-height: 420px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.hero h1 {
-  font-size: clamp(2rem, 6vw, 3.4rem);
-  margin-bottom: 12px;
-}
-
-.hero p {
-  max-width: 560px;
-  margin: 0 auto 26px;
-  color: #d5deea;
-}
-
-.hero .btn {
-  margin: 6px;
-}
-
-/* ---------- Services ---------- */
-.services {
-  background: var(--light);
-  padding: 60px 0;
-}
-
-.services h2 {
-  text-align: center;
-  font-size: 2.4rem;
-  margin-bottom: 8px;
-}
-
-.subtitle {
-  text-align: center;
-  margin-bottom: 36px;
-  color: #5b6b7c;
-}
-
-.cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 22px;
-}
-
-.card {
-  background: var(--white);
-  padding: 26px;
-  border-radius: 10px;
-  border-top: 4px solid var(--blue);
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
-  transition: transform 0.3s ease, box-shadow 0.3s ease,
-    background 0.3s ease, color 0.3s ease,
-    border-color 0.3s ease;
-}
-
-.card .icon {
-  display: inline-block;
-  font-size: 2rem;
-  margin-bottom: 10px;
-  transform-origin: center;
-  transition: transform 0.3s ease;
-}
-
-.card h3 {
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 1.25rem;
-  font-weight: bold;
-  margin-bottom: 8px;
-  color: var(--blue);
-  transition: color 0.3s ease;
-}
-
-/* ---------- Footer ---------- */
-footer {
-  background: var(--blue);
-  color: #d5deea;
-  text-align: center;
-  padding: 20px 0;
-}
-
-/* ---------- Button hover effects ---------- */
 .btn,
 .icon-link {
   transition: transform 0.25s ease, box-shadow 0.25s ease,
     background-color 0.25s ease, color 0.25s ease;
 }
 
-.btn-white:hover,
 .btn-yellow:hover {
   background: var(--sky);
   transform: translateY(-3px);
@@ -238,8 +146,7 @@ footer {
 }
 
 .icon-link.whatsapp:hover {
-  background: #1ebe5b;
-  color: var(--white);
+  background: var(--whatsapp-dark);
   box-shadow: 0 8px 18px rgba(37, 211, 102, 0.45);
 }
 
@@ -254,16 +161,195 @@ footer {
   outline-offset: 3px;
 }
 
-/* ---------- Card hover effects ---------- */
+/* ---------- 5. Hero ---------- */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 420px;
+  padding: 90px 0 100px;
+  background-color: var(--blue);
+  background-image:
+    linear-gradient(rgba(11, 31, 58, 0), rgba(11, 31, 58, 0.75)),
+    url("https://selfguard.co.in/admin/app/webroot/uploaded_data/blogs_img/self.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: var(--white);
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 6vw, 3.4rem);
+  margin-bottom: 12px;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+}
+
+.hero p {
+  max-width: 560px;
+  margin: 0 auto 26px;
+  color: #d5deea;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.45);
+}
+
+.hero .btn {
+  margin: 6px;
+}
+
+/* ---------- 6. Services & cards ---------- */
+.services {
+  background: var(--light);
+  padding: 60px 0;
+}
+
+.services h2 {
+  text-align: center;
+  font-size: 2.4rem;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  text-align: center;
+  margin-bottom: 36px;
+  color: var(--muted);
+}
+
+/* Flex (not grid) so the last row of cards is centred */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--gap);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 14px;
+  background: var(--white);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease,
+    background 0.3s ease, color 0.3s ease;
+}
+
+.card-photo {
+  position: relative;
+  height: 180px;
+  background-color: #1f2937;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/* Dark fade at the bottom of the photo so the icon stays readable */
+.card-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0) 60%);
+}
+
+.card-photo .icon {
+  position: absolute;
+  left: 14px;
+  bottom: 10px;
+  z-index: 1;
+  font-size: 1.8rem;
+  transform-origin: left bottom;
+  transition: transform 0.3s ease;
+}
+
+.card-body {
+  flex: 1;
+  padding: 16px 18px 20px;
+}
+
+.card-body h3 {
+  margin-bottom: 6px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.25rem;
+  font-weight: bold;
+  letter-spacing: 0;
+  color: var(--blue);
+  transition: color 0.3s ease;
+}
+
+/* --- Photo for each service card --- */
+.card-photo--wiring {
+  background-image: url("https://images.unsplash.com/photo-1705579610383-4f9b36e2a920?auto=format&fit=crop&w=800&q=70");
+}
+
+.card-photo--lights {
+  background-image: url("https://images.unsplash.com/photo-1716913015560-a231400ce141?auto=format&fit=crop&w=800&q=70");
+}
+
+.card-photo--socket {
+  background-image: url("https://images.unsplash.com/photo-1631329456948-f422b8e7686d?auto=format&fit=crop&w=800&q=70");
+}
+
+.card-photo--panel {
+  background-image: url("https://images.pexels.com/photos/257736/pexels-photo-257736.jpeg?auto=compress&w=800");
+}
+
+.card-photo--inverter {
+  background-image: url("https://images.unsplash.com/photo-1744113439895-14529bb2f6e6?auto=format&fit=crop&w=800&q=70");
+}
+
+.card-photo--emergency {
+  background-image: url("https://images.unsplash.com/photo-1612203264166-e00118d63b94?auto=format&fit=crop&w=800&q=70");
+}
+
+.card-photo--plumbing {
+  background-image: url("https://images.pexels.com/photos/6419128/pexels-photo-6419128.jpeg?auto=compress&w=800");
+}
+
+.card-photo--tap {
+  background-image: url("https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=800&q=70");
+}
+
+.card-photo--fan {
+  background-image: url("https://images.unsplash.com/photo-1624701928517-44c8ac49d93c?auto=format&fit=crop&w=800&q=70");
+}
+
+/* Geyser: product photo on white, shown fully (not cropped) */
+.card-photo--geyser {
+  background-image: url("https://longwayindia.com/cdn/shop/files/LW-Superb-Gray-10L-P1_327605e3-feac-4084-b0aa-ffa465f2cdbb.jpg?v=1760073165&width=700");
+  background-color: var(--white);
+  background-size: contain;
+}
+
+.card-photo--geyser::after {
+  display: none;
+}
+
+/* Cooler: no photo, big icon on a gradient */
+.card-photo--icon {
+  background-image: linear-gradient(135deg, #1e3a8a, #0ea5e9);
+}
+
+.card-photo--icon::after {
+  display: none;
+}
+
+.card-photo--icon .icon {
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 4rem;
+  transform-origin: center;
+}
+
+/* --- Card hover / press --- */
 @media (hover: hover) {
   .card:hover {
-    transform: translateY(-10px);
+    transform: translateY(-8px);
     background: linear-gradient(135deg, var(--blue), var(--blue-mid));
     color: var(--white);
-    border-top-color: var(--sky);
     box-shadow: 0 16px 34px rgba(29, 78, 137, 0.4),
       0 0 0 2px rgba(159, 211, 255, 0.35);
-    cursor: pointer;
   }
 
   .card:hover h3 {
@@ -279,27 +365,38 @@ footer {
   transform: scale(0.98);
 }
 
-/* ---------- Large screens ---------- */
+/* ---------- 7. Footer ---------- */
+footer {
+  background: var(--blue);
+  color: #d5deea;
+  text-align: center;
+  padding: 20px 0;
+}
+
+/* ---------- 8. Responsive ---------- */
+/* 2 cards per row */
+@media (min-width: 640px) {
+  .card {
+    width: calc((100% - var(--gap)) / 2);
+  }
+}
+
+/* 3 cards per row + taller hero */
 @media (min-width: 1024px) {
+  .card {
+    width: calc((100% - 2 * var(--gap)) / 3);
+  }
+
   .hero {
     min-height: 600px;
   }
 }
 
-.card-photo.no-photo {
-  background-image: linear-gradient(135deg, #1e3a8a, #0ea5e9);
-}
-
-.card-photo.no-photo .icon {
-  inset: 0;
-  left: 0;
-  bottom: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 4rem;
-}
-
-.card-photo.no-photo::after {
-  display: none;
+/* ---------- 9. Motion preferences ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
 }
